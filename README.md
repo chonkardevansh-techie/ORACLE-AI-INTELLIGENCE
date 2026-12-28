@@ -11,8 +11,6 @@
 ![Gemini](https://img.shields.io/badge/Gemini-AI-8E75B2)
 ![Tavily](https://img.shields.io/badge/Tavily-search-0E1A2B)
 
-**[🚀 Open the live app](https://YOUR-APP-NAME.streamlit.app)**
-
 </div>
 
 ORACLE is a research application that turns one question into a source-cited intelligence brief. It searches the web, analyses what it finds, checks the claims and looks for disagreement.
